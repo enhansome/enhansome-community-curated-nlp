@@ -19,7 +19,7 @@
             "open_issues": 248,
             "owner": "nltk",
             "repo": "nltk",
-            "stars": 14775,
+            "stars": 14776,
             "topics": [
               "machine-learning",
               "natural-language-processing",
@@ -317,7 +317,7 @@
             "open_issues": 554,
             "owner": "facebookresearch",
             "repo": "fastText",
-            "stars": 26497,
+            "stars": 26494,
             "topics": []
           },
           "first_seen": "2026-08-28T16:28:15.066Z"
@@ -517,7 +517,7 @@
                 "open_issues": 198,
                 "owner": "google",
                 "repo": "seq2seq",
-                "stars": 5619,
+                "stars": 5620,
                 "topics": [
                   "deeplearning",
                   "machine-translation",
@@ -544,7 +544,7 @@
                 "open_issues": 97,
                 "owner": "marian-nmt",
                 "repo": "marian",
-                "stars": 1475,
+                "stars": 1474,
                 "topics": [
                   "cuda",
                   "fast",
@@ -570,7 +570,7 @@
                 "open_issues": 6,
                 "owner": "alex-berard",
                 "repo": "seq2seq",
-                "stars": 387,
+                "stars": 386,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:28:15.066Z"
@@ -866,7 +866,7 @@
             "open_issues": 10,
             "owner": "keon",
             "repo": "awesome-nlp",
-            "stars": 19195,
+            "stars": 19198,
             "topics": [
               "awesome",
               "awesome-list",
@@ -896,7 +896,7 @@
             "open_issues": 2,
             "owner": "diasks2",
             "repo": "ruby-nlp",
-            "stars": 1284,
+            "stars": 1283,
             "topics": []
           },
           "first_seen": "2026-08-28T16:28:15.066Z"
@@ -948,7 +948,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:23:37.922Z",
+    "last_updated": "2026-12-03T03:33:56.448Z",
     "original_repository_info": {
       "archived": false,
       "description": "Community Curated NLP List",

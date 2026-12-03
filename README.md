@@ -29,7 +29,7 @@
 
 # Text NLP Suites
 
-* [NLTK](https://github.com/nltk/nltk) ⭐ 14,775 | 🐛 248 | 🌐 Python | 📅 2026-11-28
+* [NLTK](https://github.com/nltk/nltk) ⭐ 14,776 | 🐛 248 | 🌐 Python | 📅 2026-11-28
 * [CogComp's NLP libraries](https://github.com/CogComp/cogcomp-nlp) ⭐ 480 | 🐛 200 | 🌐 Java | 📅 2023-07-07
 * [PyNLPl](https://github.com/proycon/pynlpl/) ⭐ 474 | 🐛 4 | 🌐 Python | 📅 2023-09-14
 * [Gensim](https://radimrehurek.com/gensim/)
@@ -125,8 +125,8 @@ The *deep* here isn't *"deep learing"* deep ;P , see <https://en.wikipedia.org/w
 
 * Neural MT
   * [Google Seq2Seq](https://github.com/google/seq2seq) ⚠️ Archived
-  * [Amunmt](https://github.com/amunmt/amunmt) ⭐ 1,475 | 🐛 97 | 🌐 C++ | 📅 2023-08-25
-  * [Eske Seq2seq](https://github.com/eske/seq2seq) ⭐ 387 | 🐛 6 | 🌐 Python | 📅 2019-05-09
+  * [Amunmt](https://github.com/amunmt/amunmt) ⭐ 1,474 | 🐛 97 | 🌐 C++ | 📅 2023-08-25
+  * [Eske Seq2seq](https://github.com/eske/seq2seq) ⭐ 386 | 🐛 6 | 🌐 Python | 📅 2019-05-09
   * [OpenNMT](http://opennmt.net/)
 
 * Phrased-based MT
@@ -194,8 +194,8 @@ The *deep* here isn't *"deep learing"* deep ;P , see <https://en.wikipedia.org/w
 
 # List of Lists of NLP Resources/Tools
 
-* [Awesome NLP](https://github.com/keon/awesome-nlp) ⭐ 19,195 | 🐛 10 | 📅 2026-11-20 (The original one, curated by @keon and @outpark)
-* [Ruby NLP Resources/Tools](https://github.com/diasks2/ruby-nlp) ⭐ 1,284 | 🐛 2 | 📅 2023-03-05
+* [Awesome NLP](https://github.com/keon/awesome-nlp) ⭐ 19,198 | 🐛 10 | 📅 2026-11-20 (The original one, curated by @keon and @outpark)
+* [Ruby NLP Resources/Tools](https://github.com/diasks2/ruby-nlp) ⭐ 1,283 | 🐛 2 | 📅 2023-03-05
 * [Repo tagged with `nlp` on Github.com](https://github.com/search?q=topic%3Anlp\&type=Repositories)
 * [Java or Python for NLP?](http://stackoverflow.com/questions/22904025/java-or-python-for-natural-language-processing)
 * [OpenSource Deep QA Resources](https://docs.google.com/document/d/1XCHWQkgFBS8Iy_y9-1-R82jGS8T_CrKiMxleqpqtmJg/edit?usp=sharing) (also [nice talk](https://www.slideshare.net/jackpark/jst-talk-final))
@@ -218,4 +218,4 @@ The *deep* here isn't *"deep learing"* deep ;P , see <https://en.wikipedia.org/w
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
